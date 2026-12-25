@@ -1,0 +1,8 @@
+rules_version = '2';
+// Pictures are uploaded by the backend and viewed through their download links.
+// Nobody can list or upload directly from a browser.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

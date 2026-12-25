@@ -1,0 +1,635 @@
+{
+  "categories": [
+    {
+      "id": "spices",
+      "name": "Spices",
+      "desc": "Turmeric, red chilli, cumin, black pepper, cardamom and blends.",
+      "highlight": "Whole and powder",
+      "ar": {
+        "name": "التوابل",
+        "desc": "الكركم والفلفل الأحمر والكمون والفلفل الأسود والهيل والخلطات.",
+        "highlight": "كاملة ومطحونة"
+      },
+      "color": "#b5541c",
+      "icon": "bi-flower1",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 0,
+      "products": [
+        {
+          "name": "Turmeric",
+          "ar": "الكركم",
+          "moq": "5 MT",
+          "moqAr": "5 طن متري",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Red chilli",
+          "ar": "الفلفل الأحمر",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Cumin seeds",
+          "ar": "بذور الكمون",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Black pepper",
+          "ar": "الفلفل الأسود",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Cardamom",
+          "ar": "الهيل",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Coriander",
+          "ar": "الكزبرة",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Basmati & non-basmati rice",
+      "desc": "1121, Pusa and traditional basmati, Sona Masoori and IR64.",
+      "highlight": "Branded or private label",
+      "ar": {
+        "name": "أرز بسمتي وغير بسمتي",
+        "desc": "بسمتي 1121 وبوسا والبسمتي التقليدي وسونا مسوري وIR64.",
+        "highlight": "بعلامتنا أو بعلامتك الخاصة"
+      },
+      "color": "#a7801f",
+      "icon": "bi-basket2",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 1,
+      "products": [
+        {
+          "name": "1121 Basmati",
+          "ar": "بسمتي 1121",
+          "moq": "1 × 20 ft container",
+          "moqAr": "حاوية 20 قدمًا",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Pusa Basmati",
+          "ar": "بسمتي بوسا",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Traditional Basmati",
+          "ar": "بسمتي تقليدي",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Sona Masoori",
+          "ar": "سونا مسوري",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "IR64 non-basmati",
+          "ar": "أرز IR64 غير بسمتي",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "Tea & coffee",
+      "desc": "Assam CTC, Darjeeling, Nilgiri teas and Indian coffee beans.",
+      "highlight": "Bulk and retail packs",
+      "ar": {
+        "name": "الشاي والقهوة",
+        "desc": "شاي آسام CTC ودارجيلنغ ونيلجيري وحبوب القهوة الهندية.",
+        "highlight": "عبوات بالجملة وللتجزئة"
+      },
+      "color": "#4f7a2e",
+      "icon": "bi-cup-hot",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 2,
+      "products": [
+        {
+          "name": "Assam CTC",
+          "ar": "شاي آسام CTC",
+          "moq": "2 MT",
+          "moqAr": "2 طن متري",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Darjeeling",
+          "ar": "شاي دارجيلنغ",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Nilgiri",
+          "ar": "شاي نيلجيري",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Arabica coffee",
+          "ar": "قهوة أرابيكا",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Robusta coffee",
+          "ar": "قهوة روبوستا",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "textiles",
+      "name": "Textiles & garments",
+      "desc": "Cotton yarn, bed linen, towels and readymade garments.",
+      "highlight": "Custom specs welcome",
+      "ar": {
+        "name": "المنسوجات والملابس",
+        "desc": "غزل القطن ومفارش الأسرّة والمناشف والملابس الجاهزة.",
+        "highlight": "نرحب بالمواصفات الخاصة"
+      },
+      "color": "#2f7fa0",
+      "icon": "bi-scissors",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 3,
+      "products": [
+        {
+          "name": "Cotton yarn",
+          "ar": "غزل القطن",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Bed linen",
+          "ar": "مفارش الأسرّة",
+          "moq": "1,000 sets",
+          "moqAr": "1,000 طقم",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Towels",
+          "ar": "المناشف",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Readymade garments",
+          "ar": "ملابس جاهزة",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "handicrafts",
+      "name": "Handicrafts & decor",
+      "desc": "Brass, wood, marble and handmade home decor.",
+      "highlight": "Sample orders available",
+      "ar": {
+        "name": "الحرف اليدوية والديكور",
+        "desc": "ديكور منزلي من النحاس والخشب والرخام ومشغولات يدوية.",
+        "highlight": "طلبات العينات متاحة"
+      },
+      "color": "#d24a26",
+      "icon": "bi-gem",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 4,
+      "products": [
+        {
+          "name": "Brass decor",
+          "ar": "ديكور نحاسي",
+          "moq": "300 pieces",
+          "moqAr": "300 قطعة",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Wooden furniture",
+          "ar": "أثاث خشبي",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Marble items",
+          "ar": "منتجات رخامية",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Textile decor",
+          "ar": "ديكور نسيجي",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "leather",
+      "name": "Leather goods",
+      "desc": "Bags, footwear, belts, wallets and jackets.",
+      "highlight": "OEM manufacturing",
+      "ar": {
+        "name": "المنتجات الجلدية",
+        "desc": "الحقائب والأحذية والأحزمة والمحافظ والسترات.",
+        "highlight": "تصنيع حسب الطلب OEM"
+      },
+      "color": "#7a5a3a",
+      "icon": "bi-handbag",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 5,
+      "products": [
+        {
+          "name": "Bags",
+          "ar": "الحقائب",
+          "moq": "500 pieces",
+          "moqAr": "500 قطعة",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Footwear",
+          "ar": "الأحذية",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Belts & wallets",
+          "ar": "الأحزمة والمحافظ",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Jackets",
+          "ar": "السترات",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "produce",
+      "name": "Fresh fruits & vegetables",
+      "desc": "Onion, grapes, pomegranate, banana and mango.",
+      "highlight": "Reefer and air freight",
+      "ar": {
+        "name": "الفواكه والخضروات الطازجة",
+        "desc": "البصل والعنب والرمان والموز والمانجو.",
+        "highlight": "حاويات مبردة وشحن جوي"
+      },
+      "color": "#2f8a5a",
+      "icon": "bi-apple",
+      "cover": "Pomegranate",
+      "image": "",
+      "active": true,
+      "order": 6,
+      "products": [
+        {
+          "name": "Onion",
+          "ar": "البصل",
+          "moq": "1 × 40 ft reefer",
+          "moqAr": "حاوية مبردة 40 قدمًا",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Grapes",
+          "ar": "العنب",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Pomegranate",
+          "ar": "الرمان",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Banana",
+          "ar": "الموز",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Mango",
+          "ar": "المانجو",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    },
+    {
+      "id": "pulses",
+      "name": "Pulses & oilseeds",
+      "desc": "Chickpeas, toor dal, sesame seeds and groundnuts.",
+      "highlight": "Machine cleaned, sortexed",
+      "ar": {
+        "name": "البقوليات والبذور الزيتية",
+        "desc": "الحمص والتور دال وبذور السمسم والفول السوداني.",
+        "highlight": "منظفة آليًا ومفرزة"
+      },
+      "color": "#8a6a2a",
+      "icon": "bi-egg",
+      "cover": "",
+      "image": "",
+      "active": true,
+      "order": 7,
+      "products": [
+        {
+          "name": "Chickpeas",
+          "ar": "الحمص",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Toor dal",
+          "ar": "تور دال",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        },
+        {
+          "name": "Sesame seeds",
+          "ar": "بذور السمسم",
+          "moq": "10 MT",
+          "moqAr": "10 طن متري",
+          "photo": "",
+          "popular": true
+        },
+        {
+          "name": "Groundnuts",
+          "ar": "الفول السوداني",
+          "moq": "",
+          "moqAr": "",
+          "photo": "",
+          "popular": false
+        }
+      ]
+    }
+  ],
+  "markets": [
+    {
+      "code": "AE",
+      "country": "United Arab Emirates",
+      "location": "Dubai · Jebel Ali Port",
+      "ar": {
+        "country": "الإمارات العربية المتحدة",
+        "location": "دبي · ميناء جبل علي"
+      },
+      "order": 0,
+      "active": true
+    },
+    {
+      "code": "SA",
+      "country": "Saudi Arabia",
+      "location": "Jeddah · Dammam",
+      "ar": {
+        "country": "المملكة العربية السعودية",
+        "location": "جدة · الدمام"
+      },
+      "order": 1,
+      "active": true
+    },
+    {
+      "code": "QA",
+      "country": "Qatar",
+      "location": "Doha · Hamad Port",
+      "ar": {
+        "country": "قطر",
+        "location": "الدوحة · ميناء حمد"
+      },
+      "order": 2,
+      "active": true
+    },
+    {
+      "code": "US",
+      "country": "United States",
+      "location": "New York · Los Angeles",
+      "ar": {
+        "country": "الولايات المتحدة",
+        "location": "نيويورك · لوس أنجلوس"
+      },
+      "order": 3,
+      "active": true
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "location": "Toronto · Vancouver",
+      "ar": {
+        "country": "كندا",
+        "location": "تورونتو · فانكوفر"
+      },
+      "order": 4,
+      "active": true
+    },
+    {
+      "code": "GB",
+      "country": "United Kingdom",
+      "location": "London · Felixstowe",
+      "ar": {
+        "country": "المملكة المتحدة",
+        "location": "لندن · فيليكستو"
+      },
+      "order": 5,
+      "active": true
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "location": "Hamburg",
+      "ar": {
+        "country": "ألمانيا",
+        "location": "هامبورغ"
+      },
+      "order": 6,
+      "active": true
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
+      "location": "Rotterdam",
+      "ar": {
+        "country": "هولندا",
+        "location": "روتردام"
+      },
+      "order": 7,
+      "active": true
+    },
+    {
+      "code": "MY",
+      "country": "Malaysia",
+      "location": "Kuala Lumpur · Port Klang",
+      "ar": {
+        "country": "ماليزيا",
+        "location": "كوالالمبور · ميناء كلانغ"
+      },
+      "order": 8,
+      "active": true
+    },
+    {
+      "code": "SG",
+      "country": "Singapore",
+      "location": "Singapore Port",
+      "ar": {
+        "country": "سنغافورة",
+        "location": "ميناء سنغافورة"
+      },
+      "order": 9,
+      "active": true
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "location": "Sydney · Melbourne",
+      "ar": {
+        "country": "أستراليا",
+        "location": "سيدني · ملبورن"
+      },
+      "order": 10,
+      "active": true
+    },
+    {
+      "code": "ZA",
+      "country": "South Africa",
+      "location": "Durban",
+      "ar": {
+        "country": "جنوب أفريقيا",
+        "location": "ديربان"
+      },
+      "order": 11,
+      "active": true
+    }
+  ],
+  "company": {
+    "facebook": "",
+    "linkedin": "",
+    "name": "Rayyan Exports",
+    "tagline": "Indian products to the world",
+    "phone": "+91 55500 12345",
+    "whatsapp": "+91 55500 12345",
+    "email": "export@rayyanexports.example",
+    "instagram": "https://www.instagram.com/",
+    "address": "Sample address, Andheri East, Mumbai, Maharashtra 400069, India",
+    "hours": "Mon–Sat, 9:30 am – 7:00 pm IST",
+    "ar": {
+      "tagline": "منتجات هندية إلى العالم",
+      "address": "عنوان تجريبي، أنديري إيست، مومباي، ماهاراشترا 400069، الهند",
+      "hours": "الإثنين–السبت، 9:30 صباحًا – 7:00 مساءً بتوقيت الهند"
+    }
+  },
+  "faq": [
+    {
+      "q": "What is the minimum order quantity?",
+      "a": "It depends on the product. Most bulk goods start from one 20 ft container; handicrafts and garments can start with smaller trial orders.",
+      "qAr": "ما هو الحد الأدنى للطلب؟",
+      "aAr": "يعتمد ذلك على المنتج. تبدأ معظم البضائع السائبة من حاوية واحدة 20 قدمًا، ويمكن أن تبدأ الحرف اليدوية والملابس بطلبات تجريبية أصغر."
+    },
+    {
+      "q": "Can I get a sample before ordering?",
+      "a": "Yes. Choose \"Yes\" for \"Need a sample first?\" in the query form and we will confirm sample cost and courier time in the quotation.",
+      "qAr": "هل يمكنني الحصول على عينة قبل الطلب؟",
+      "aAr": "نعم. اختر \"نعم\" في خانة \"هل تحتاج عينة أولًا؟\" وسنؤكد تكلفة العينة ومدة الشحن السريع في عرض السعر."
+    },
+    {
+      "q": "Which payment terms do you accept?",
+      "a": "Terms are agreed per order and stated in the quotation, commonly an advance by bank transfer with the balance against documents, or a letter of credit.",
+      "qAr": "ما شروط الدفع المقبولة؟",
+      "aAr": "يتم الاتفاق على الشروط لكل طلب وتُذكر في عرض السعر، وغالبًا دفعة مقدمة بتحويل بنكي والباقي مقابل المستندات، أو خطاب اعتماد."
+    },
+    {
+      "q": "Which export documents do you provide?",
+      "a": "Commercial invoice, packing list, bill of lading, certificate of origin, and product certificates such as phytosanitary or fumigation where the destination requires them.",
+      "qAr": "ما مستندات التصدير التي تقدمونها؟",
+      "aAr": "الفاتورة التجارية وقائمة التعبئة وبوليصة الشحن وشهادة المنشأ، وشهادات المنتج مثل الصحة النباتية أو التبخير عندما تتطلبها دولة الوجهة."
+    },
+    {
+      "q": "How long does shipping take?",
+      "a": "Production and loading time depends on the product and quantity; sea transit is added on top and varies by destination port. Your quotation states both.",
+      "qAr": "كم يستغرق الشحن؟",
+      "aAr": "يعتمد وقت الإنتاج والتحميل على المنتج والكمية، ويضاف إليه وقت الشحن البحري الذي يختلف حسب ميناء الوصول. يوضح عرض السعر المدتين."
+    }
+  ]
+}
